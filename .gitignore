@@ -25,3 +25,10 @@ results/
 .vscode/
 data/calibration/
 data/calibration/
+
+# Dashboard
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.vite/
+dashboard/.env
+dashboard/.env.*
