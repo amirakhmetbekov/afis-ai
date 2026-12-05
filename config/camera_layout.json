@@ -1,0 +1,27 @@
+{
+  "system": "AFIS",
+  "camera_layout": {
+    "gige1": {
+      "position": "top_right",
+      "view_type": "angled"
+    },
+    "gige2": {
+      "position": "top_center",
+      "view_type": "overhead"
+    },
+    "gige3": {
+      "position": "top_left",
+      "view_type": "angled"
+    },
+    "cam0": {
+      "position": "bottom",
+      "view_type": "underside"
+    },
+    "cam1": {
+      "position": "bottom",
+      "view_type": "underside"
+    }
+  },
+  "intrinsic_calibration_available": false,
+  "extrinsic_calibration_available": false
+}

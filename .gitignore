@@ -1,0 +1,27 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Camera images and datasets
+data/raw/
+data/real_scans/
+data/multiview/
+data/processed/
+outputs/
+results/
+
+# Generated files
+*.log
+.DS_Store
+.vscode/
+data/calibration/
+data/calibration/
