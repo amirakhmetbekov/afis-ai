@@ -1,0 +1,20 @@
+
+# AFIS-AI Python Dependencies
+# Development environment: Python 3.13
+
+# Deep Learning
+torch==2.15.0
+torchvision==0.29.2
+transformers==5.24.0
+ultralytics==8.4.208
+
+# Computer Vision
+opencv-python==5.0.0.93
+Pillow==13.0.0
+rembg==2.0.87
+onnxruntime==1.31.1
+
+# Scientific Computing
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2
